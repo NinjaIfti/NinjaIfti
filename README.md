@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Iftikhar Ahmed</h1>
+<h1 align="center">Hi 👋 I'm Iftikhar Ahmed</h1>
 <h3 align="center">Research Assistant @ Big-Matrix R&D Lab </h3>
 
 <p align="center">
